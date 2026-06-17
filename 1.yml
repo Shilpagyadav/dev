@@ -2,10 +2,8 @@ trigger:
 - main
 
 pool:
-  name: 'MyPool'
+  vmImage: 'ubuntu-latest'
 
 steps:
-- script: echo "Installing dependencies"
-- script: echo "Building Application"
-- script: echo "Running Tests"
-- script: echo "Deploying Application"
+- script: echo "Hello World"
+  displayName: 'Test Pipeline'
